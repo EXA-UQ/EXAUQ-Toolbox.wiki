@@ -4,6 +4,8 @@ When contributing to the code in this repository, please adhere to the following
 
 Docstrings should be written in the Numpy format.
 
+We use type hinting throughout the codebase.
+
 
 # Dependency management
 
