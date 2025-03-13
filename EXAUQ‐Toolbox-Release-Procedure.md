@@ -1,3 +1,7 @@
+This document outlines the step-by-step process for creating and publishing new releases of the EXAUQ-Toolbox. It covers the complete workflow from preparation to post-release activities, ensuring consistent and reliable versioning. Follow these instructions to properly update the codebase, maintain documentation, manage branch protections, and synchronize development branches after each release. This procedure helps maintain code quality and ensures all team members follow standardized release practices.
+
+---
+
 ### **1. Ensure `dev` is Up to Date**
 Before starting, make sure your `dev` branch is fully updated:
 
@@ -160,10 +164,7 @@ After merging, delete the sync branch:
 git branch -d sync-dev-with-main
 git push origin --delete sync-dev-with-main
 ```
-
----
-
-#### ✅ **Done!**  
+ 
 Now `dev` is fully updated with the latest changes from `main`, ensuring all development continues from the latest release. 🚀  
 
 ---
