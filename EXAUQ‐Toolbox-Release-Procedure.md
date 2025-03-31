@@ -45,11 +45,21 @@ Bump the version number in `pyproject.toml`:
 version = "X.Y.Z"  # Update to the new version
 ```
 
-Commit and push the version bump:
+Also update the version and release date in `CITATION.cff`:
+
+```yaml
+version: "vX.Y.Z"
+date-released: YYYY-MM-DD
+```
+
+**Note:**  
+Keep the DOI as the *concept DOI* (`10.5281/zenodo.15005642`) so it always points to the latest version — no need to change this per release.
+
+Then commit and push:
 
 ```bash
-git add pyproject.toml
-git commit -m "Bump version to X.Y.Z"
+git add pyproject.toml CITATION.cff
+git commit -m "Bump version to vX.Y.Z and update CITATION.cff"
 git push origin release-vX.Y.Z
 ```
 
