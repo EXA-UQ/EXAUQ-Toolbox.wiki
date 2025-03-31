@@ -20,7 +20,7 @@ python -m unittest discover -s tests
 Check that the notebooks build correctly:
 
 ```bash
-python scripts\build_notebooks.py 
+python scripts/build_notebooks.py 
 ```
 
 Check that the documentation builds correctly:
